@@ -123,7 +123,7 @@ test("the sketch layout: full-screen shell, then navigation, intro, timeline, an
   expect(layout.projects).toBeGreaterThan(layout.education);
   await expect(
     page.getByRole("textbox", { name: "Terminal command" }),
-  ).toHaveAttribute("placeholder", "help");
+  ).toHaveAttribute("placeholder", "type help");
   await expect(page.locator(".terminal-entry")).toHaveCount(0);
   await expect(
     page.locator(".shell-masthead, .shell-keyboard-hint"),

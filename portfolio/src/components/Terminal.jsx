@@ -348,7 +348,7 @@ export default function Terminal({ onResume }) {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={onInputKey}
-              placeholder="help"
+              placeholder="type help"
               autoComplete="off"
               autoCapitalize="off"
               spellCheck="false"
